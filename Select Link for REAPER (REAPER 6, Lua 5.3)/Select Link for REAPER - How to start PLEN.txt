@@ -1,0 +1,146 @@
+SELECT LINK FOR REAPER — SZYBKI START / QUICK START
+============================================
+
+
+─────────────────────────────────────────
+PL — INSTRUKCJA INSTALACJI
+─────────────────────────────────────────
+
+INSTALACJA PRZEZ REAPACK (zamiast kroków 1-4)
+   Zamiast kopiować plik ręcznie możesz zainstalować Select Link for REAPER przez ReaPack -
+   wtedy aktualizacje przychodzą same (Extensions → ReaPack → Synchronize packages).
+   a) Extensions → ReaPack → Import repositories... i wklej adres:
+       https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml
+   b) Extensions → ReaPack → Browse packages... → wyszukaj "Select Link for REAPER" →
+      zaznacz "Emelowsky - Select Link for REAPER" → Install → Apply
+      (REAPER 6: pakiet z dopiskiem "(REAPER 6, Lua 5.3)").
+   c) UWAGA - INNY FOLDER: ReaPack instaluje skrypt do
+       .../REAPER/Scripts/Emelowsky/Select Link for REAPER/
+      (z dodatkowym folderem "Emelowsky"), a nie do .../REAPER/Scripts/Select Link for REAPER/
+      jak przy instalacji ręcznej.
+   d) Obie akcje (główną i "(Options)") ReaPack sam dodaje do Action List -
+      krok 4 pomijasz.
+   e) Wybierz JEDEN sposób instalacji - kopia ręczna i kopia z ReaPacka to dwie
+      osobne akcje (ustawienia mają wspólne). Gdy przechodzisz na ReaPack, usuń
+      starą kopię ręczną.
+   Ikona paska narzędzi (krok 5 - z paczki ze sklepu) działa tak samo.
+
+1. Otwórz folder zasobów REAPERa
+   W REAPERze: Options → Show REAPER resource path in explorer/finder.
+
+2. Stwórz folder na skrypt (jeśli jeszcze nie istnieje)
+   W środku znajdź folder "Scripts", a w nim utwórz nowy podfolder o nazwie:
+       Select Link for REAPER
+   Docelowa ścieżka będzie wyglądać mniej więcej tak:
+       .../REAPER/Scripts/Select Link for REAPER/
+
+3. Wgraj OBA pliki skryptu do tego folderu
+       .../REAPER/Scripts/Select Link for REAPER/Emelowsky - Select Link for REAPER.lua
+       .../REAPER/Scripts/Select Link for REAPER/Emelowsky - Select Link for REAPER (Options).lua
+   Pierwszy włącza i wyłącza Select Link, drugi otwiera okno Opcji.
+   REAPER 7: pliki z folderu "Lua 5.4 (REAPER 7)". REAPER 6: pliki z paczki
+   "(REAPER 6, Lua 5.3)".
+   Skrypt jest bezpłatny i nie wymaga aktywacji. Wymaga rozszerzenia
+   ReaImGui (Extensions → ReaPack → Browse packages…, wyszukaj "ReaImGui").
+   Zalecane: js_ReaScriptAPI (też przez ReaPack) - dzięki niemu złapana grupa
+   zaznaczonych itemów zawsze zostaje zaznaczona razem ze swoimi śladami.
+
+4. Dodaj skrypt do listy akcji REAPERa (Actions)
+   a) W REAPERze: Actions → Show action list.
+   b) Kliknij "New action..." → "Load ReaScript...".
+   c) Wskaż oba pliki .lua z kroku 3 (można zaznaczyć dwa naraz).
+   d) Na liście akcji pojawią się "Emelowsky - Select Link for REAPER"
+      i "Emelowsky - Select Link for REAPER (Options)".
+   WAŻNE: jeśli przypisujesz skrót klawiszowy, w oknie wyboru klawisza wybierz
+   Scope "Global + text fields", a nie samo "Global" - inaczej skrót nie
+   zadziała, gdy kursor stoi w polu tekstowym.
+
+5. Przycisk na pasku narzędzi (zalecany)
+   a) Rozpakuj "Emelowsky - Select Link for REAPER (toolbar icon).zip" do folderu
+      zasobów REAPERa (krok 1) - ikony trafią do Data/toolbar_icons/.
+   b) PPM na pasku narzędzi → Customize toolbar... → Add... → wybierz
+      "Emelowsky - Select Link for REAPER".
+   c) Zaznacz nowy przycisk → Icon... → wybierz "Emelowsky - Select Link for REAPER"
+      → OK → Save.
+   Przycisk świeci, gdy Select Link jest włączony; drugie kliknięcie go wyłącza.
+
+Gotowe. Uruchom "Emelowsky - Select Link for REAPER" - przy pierwszym
+uruchomieniu zobaczysz okno powitalne, a Select Link zacznie działać w tle.
+Kliknij item - zaznaczy się jego ślad. Kliknij ślad - zaznaczą się jego itemy.
+Ctrl i Shift działają jak zwykle w REAPERze. Ta sama akcja wyłącza Select Link.
+Ustawienia (kierunki, zakres "tylko itemy w zaznaczeniu czasu", język, wygląd,
+"O skrypcie"): akcja "Emelowsky - Select Link for REAPER (Options)".
+Pełna instrukcja: "Select Link for REAPER - Manual (PL).pdf".
+
+
+─────────────────────────────────────────
+EN — INSTALLATION GUIDE
+─────────────────────────────────────────
+
+INSTALLING WITH REAPACK (instead of steps 1-4)
+   Instead of copying the file by hand you can install Select Link for REAPER with
+   ReaPack - updates then arrive on their own (Extensions → ReaPack →
+   Synchronize packages).
+   a) Extensions → ReaPack → Import repositories... and paste the address:
+       https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml
+   b) Extensions → ReaPack → Browse packages... → search for "Select Link for REAPER" →
+      tick "Emelowsky - Select Link for REAPER" → Install → Apply
+      (REAPER 6: the package marked "(REAPER 6, Lua 5.3)").
+   c) NOTE - A DIFFERENT FOLDER: ReaPack installs the script into
+       .../REAPER/Scripts/Emelowsky/Select Link for REAPER/
+      (with an extra "Emelowsky" folder), not into .../REAPER/Scripts/Select Link for REAPER/
+      as with a manual install.
+   d) ReaPack adds both actions (the main one and "(Options)") to the Action
+      List by itself - skip step 4.
+   e) Pick ONE way to install - a manual copy and a ReaPack copy are two
+      separate actions (they share the settings). When you move to ReaPack,
+      delete the old manual copy.
+   The toolbar icon (step 5 - from the shop package) works the same way.
+
+1. Open REAPER's resource path
+   In REAPER: Options → Show REAPER resource path in explorer/finder.
+
+2. Create a folder for the script (if it doesn't exist yet)
+   Inside, find the "Scripts" folder, and create a new subfolder named:
+       Select Link for REAPER
+   The final path should look roughly like this:
+       .../REAPER/Scripts/Select Link for REAPER/
+
+3. Copy BOTH script files into this folder
+       .../REAPER/Scripts/Select Link for REAPER/Emelowsky - Select Link for REAPER.lua
+       .../REAPER/Scripts/Select Link for REAPER/Emelowsky - Select Link for REAPER (Options).lua
+   The first one switches Select Link on and off, the second opens Options.
+   REAPER 7: the files from the "Lua 5.4 (REAPER 7)" folder. REAPER 6: the
+   files from the "(REAPER 6, Lua 5.3)" package.
+   The script is free and needs no activation. It requires the ReaImGui
+   extension (Extensions → ReaPack → Browse packages…, search for
+   "ReaImGui"). Recommended: js_ReaScriptAPI (also from ReaPack) - with it a
+   grabbed group of selected items always stays selected together with its
+   tracks.
+
+4. Add the script to REAPER's Action list
+   a) In REAPER: Actions → Show action list.
+   b) Click "New action..." → "Load ReaScript...".
+   c) Point it to both .lua files from step 3 (you can select two at once).
+   d) The action list will show "Emelowsky - Select Link for REAPER"
+      and "Emelowsky - Select Link for REAPER (Options)".
+   IMPORTANT: if you assign a keyboard shortcut, pick the "Global + text
+   fields" scope in the key dialog, not just "Global" - otherwise the shortcut
+   will not work while the cursor is in a text field.
+
+5. Toolbar button (recommended)
+   a) Unzip "Emelowsky - Select Link for REAPER (toolbar icon).zip" into REAPER's
+      resource folder (step 1) - the icons go to Data/toolbar_icons/.
+   b) Right-click the toolbar → Customize toolbar... → Add... → pick
+      "Emelowsky - Select Link for REAPER".
+   c) Select the new button → Icon... → pick "Emelowsky - Select Link for REAPER"
+      → OK → Save.
+   The button lights up while Select Link is on; a second click switches it off.
+
+Done. Run "Emelowsky - Select Link for REAPER" - the first time you'll see a
+welcome window, and Select Link starts working in the background.
+Click an item - its track gets selected. Click a track - its items get
+selected. Ctrl and Shift work as usual in REAPER. The same action switches
+Select Link off. Settings (directions, the "only items in the time selection"
+range, language, look, "About"): the "Emelowsky - Select Link for REAPER
+(Options)" action. Full guide: "Select Link for REAPER - Manual (EN).pdf".

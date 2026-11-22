@@ -4855,4 +4855,83 @@ v1.1.0
       </version>
     </reapack>
   </category>
+  <category name="Select Link for REAPER">
+    <reapack name="Emelowsky - Select Link for REAPER.lua" type="script" desc="Emelowsky - Select Link for REAPER">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi
+Select Link\par
+Links the track selection and the item selection in REAPER - like in Cubase or Pro Tools.\par
+Click an item and its track gets selected. Click a track and its items get selected. Ctrl and Shift work as usual: Select Link adds or removes the matching tracks or items.\par
+\par
+- A track selects all of its items or only the items in the time selection (Options)\par
+- Each direction can be switched off on its own\par
+- Runs in the background; the toolbar button lights up while it is on\par
+- Options: "Select Link for REAPER (Options)" action\par
+- PL / EN / DE / FR / ES\par
+\par
+Free - no license, no limits.\par
+Manuals (PDF, PL + EN) and the toolbar icon: free download on Gumroad: https://emelowsky.gumroad.com/l/select-link\par
+All Emelowsky Plugins scripts, manuals and videos: https://emelowsky.com/plugins/\par
+Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7. For REAPER 6 use the Lua 5.3 package.\par
+Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonitor aware" (Preferences > General > Advanced UI/system tweaks), then restart REAPER.
+}]]></description>
+        <link rel="website" href="https://emelowsky.gumroad.com/l/select-link">Free download with manuals (Gumroad)</link>
+        <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
+        <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
+      </metadata>
+      <version name="1.0.0" author="Emelowsky" time="2026-11-22T09:26:43Z">
+        <changelog><![CDATA[v1.0.0
+- First release]]></changelog>
+        <source file="EULA - Select Link for REAPER EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/EULA%20-%20Select%20Link%20for%20REAPER%20EN.pdf</source>
+        <source file="EULA - Select Link for REAPER PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/EULA%20-%20Select%20Link%20for%20REAPER%20PL.pdf</source>
+        <source main="main" file="Emelowsky - Select Link for REAPER (Options).lua">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/Emelowsky%20-%20Select%20Link%20for%20REAPER%20%28Options%29.lua</source>
+        <source file="Emelowsky - Select Link for REAPER (toolbar icon).zip">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/Emelowsky%20-%20Select%20Link%20for%20REAPER%20%28toolbar%20icon%29.zip</source>
+        <source main="main" file="Emelowsky - Select Link for REAPER.lua">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/Emelowsky%20-%20Select%20Link%20for%20REAPER.lua</source>
+        <source file="Select Link for REAPER - How to start PLEN.txt">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/Select%20Link%20for%20REAPER%20-%20How%20to%20start%20PLEN.txt</source>
+        <source file="Select Link for REAPER - Manual (EN).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/Select%20Link%20for%20REAPER%20-%20Manual%20%28EN%29.pdf</source>
+        <source file="Select Link for REAPER - Manual (PL).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/Select%20Link%20for%20REAPER%20-%20Manual%20%28PL%29.pdf</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Select Link for REAPER (REAPER 6, Lua 5.3)">
+    <reapack name="Emelowsky - Select Link for REAPER (REAPER 6, Lua 5.3).lua" type="script" desc="Emelowsky - Select Link for REAPER (REAPER 6, Lua 5.3)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi
+REAPER 6 (Lua 5.3) version of Select Link for REAPER. Install it only on REAPER 6 - on REAPER 7 use the main package "Select Link for REAPER".\par
+\par
+Select Link\par
+Links the track selection and the item selection in REAPER - like in Cubase or Pro Tools.\par
+Click an item and its track gets selected. Click a track and its items get selected. Ctrl and Shift work as usual: Select Link adds or removes the matching tracks or items.\par
+\par
+- A track selects all of its items or only the items in the time selection (Options)\par
+- Each direction can be switched off on its own\par
+- Runs in the background; the toolbar button lights up while it is on\par
+- Options: "Select Link for REAPER (Options)" action\par
+- PL / EN / DE / FR / ES\par
+\par
+Free - no license, no limits.\par
+Manuals (PDF, PL + EN) and the toolbar icon: free download on Gumroad: https://emelowsky.gumroad.com/l/select-link\par
+All Emelowsky Plugins scripts, manuals and videos: https://emelowsky.com/plugins/\par
+Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7. For REAPER 6 use the Lua 5.3 package.\par
+Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonitor aware" (Preferences > General > Advanced UI/system tweaks), then restart REAPER.
+}]]></description>
+        <link rel="website" href="https://emelowsky.gumroad.com/l/select-link">Free download with manuals (Gumroad)</link>
+        <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
+        <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
+      </metadata>
+      <version name="1.0.0" author="Emelowsky" time="2026-11-22T09:26:43Z">
+        <changelog><![CDATA[v1.0.0
+- First release]]></changelog>
+        <source file="EULA - Select Link for REAPER EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Select%20Link%20for%20REAPER%20EN.pdf</source>
+        <source file="EULA - Select Link for REAPER PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Select%20Link%20for%20REAPER%20PL.pdf</source>
+        <source main="main" file="Emelowsky - Select Link for REAPER (Options).lua">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Emelowsky%20-%20Select%20Link%20for%20REAPER%20%28Options%29.lua</source>
+        <source file="Emelowsky - Select Link for REAPER (toolbar icon).zip">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Emelowsky%20-%20Select%20Link%20for%20REAPER%20%28toolbar%20icon%29.zip</source>
+        <source main="main" file="Emelowsky - Select Link for REAPER.lua">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Emelowsky%20-%20Select%20Link%20for%20REAPER.lua</source>
+        <source file="Select Link for REAPER - How to start PLEN.txt">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Select%20Link%20for%20REAPER%20-%20How%20to%20start%20PLEN.txt</source>
+        <source file="Select Link for REAPER - Manual (EN).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Select%20Link%20for%20REAPER%20-%20Manual%20%28EN%29.pdf</source>
+        <source file="Select Link for REAPER - Manual (PL).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Select%20Link%20for%20REAPER%20-%20Manual%20%28PL%29.pdf</source>
+        <source file="Select Link for REAPER - REAPER 6 (Lua 5.3) PLEN.txt">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/Select%20Link%20for%20REAPER%20-%20REAPER%206%20%28Lua%205.3%29%20PLEN.txt</source>
+      </version>
+    </reapack>
+  </category>
 </index>
