@@ -1,0 +1,42 @@
+Knob Sync for REAPER - wersja dla REAPERa 6 (Lua 5.3)
+========================================================
+
+[PL]
+Pliki .lua w tym folderze to bytecode Lua 5.3 - działają TYLKO w REAPERze 6.x.
+REAPER 7 ma Lua 5.4 - tam używamy folderu "Lua 5.4 (REAPER 7)".
+
+Instalacja:
+1. REAPER > Options > Show REAPER resource path... > Scripts > utwórz folder
+   "Knob Sync for REAPER" i skopiuj do niego WSZYSTKIE 7 plików .lua z tego folderu.
+2. Wymagane: ReaImGui (Extensions > ReaPack > Browse packages > ReaImGui) - najnowszy,
+   jaki ReaPack pokaże dla tej wersji REAPERa. Opcjonalnie js_ReaScriptAPI.
+3. Actions > Show action list > New action > Load ReaScript... > zaznacz wszystkie 7 plików (Ctrl+klik).
+4. (Opcjonalnie) Ikona na pasek narzędzi: rozpakuj "Emelowsky - Knob Sync for REAPER (toolbar icon).zip"
+   do folderu zasobów REAPERa, potem Customize toolbar > Add > akcja > Icon... > "Emelowsky - Knob Sync for REAPER".
+
+ReaPack (zamiast kroków 1 i 3): Import repositories > https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml,
+potem Browse packages > "Emelowsky - Knob Sync for REAPER (REAPER 6, Lua 5.3)" > Install. Pliki trafiają do
+Scripts/Emelowsky/Knob Sync for REAPER (REAPER 6, Lua 5.3)/, a akcje ReaPack dodaje sam.
+
+Przy ponownym uruchomieniu działającego skryptu REAPER 6 zapyta, co zrobić - wybierz
+"Terminate instances" i uruchom akcję jeszcze raz (okno pokaże się od nowa, połączenia zostają w projekcie).
+
+[EN]
+The .lua files in this folder are Lua 5.3 bytecode - they work ONLY in REAPER 6.x.
+REAPER 7 uses Lua 5.4 - use the "Lua 5.4 (REAPER 7)" folder there.
+
+Installation:
+1. REAPER > Options > Show REAPER resource path... > Scripts > create a folder
+   "Knob Sync for REAPER" and copy ALL 7 .lua files from this folder into it.
+2. Required: ReaImGui (Extensions > ReaPack > Browse packages > ReaImGui) - the newest
+   version ReaPack offers for this REAPER version. Optional: js_ReaScriptAPI.
+3. Actions > Show action list > New action > Load ReaScript... > select all 7 files (Ctrl+click).
+4. (Optional) Toolbar icon: unzip "Emelowsky - Knob Sync for REAPER (toolbar icon).zip" into
+   the REAPER resource path, then Customize toolbar > Add > the action > Icon... > "Emelowsky - Knob Sync for REAPER".
+
+ReaPack (instead of steps 1 and 3): Import repositories > https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml,
+then Browse packages > "Emelowsky - Knob Sync for REAPER (REAPER 6, Lua 5.3)" > Install. The files go to
+Scripts/Emelowsky/Knob Sync for REAPER (REAPER 6, Lua 5.3)/, and ReaPack adds the actions itself.
+
+When you run the script again while it is running, REAPER 6 asks what to do - choose
+"Terminate instances" and run the action once more (the window shows again, the links stay in the project).

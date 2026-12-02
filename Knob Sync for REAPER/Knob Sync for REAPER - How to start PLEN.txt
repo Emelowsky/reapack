@@ -1,0 +1,96 @@
+KNOB SYNC FOR REAPER — SZYBKI START / QUICK START
+==================================================
+
+─────────────────────────────────────────
+PL
+─────────────────────────────────────────
+
+REAPER 7: pliki z folderu "Lua 5.4 (REAPER 7)". REAPER 6: pliki z folderu "Lua 5.3 (REAPER 6)"
+(szczegóły w "Knob Sync for REAPER - REAPER 6 (Lua 5.3) PLEN.txt").
+Wymagane: ReaImGui (Extensions → ReaPack → Browse packages → ReaImGui). Opcjonalnie: js_ReaScriptAPI.
+
+INSTALACJA PRZEZ REAPACK (zalecana - aktualizacje przychodzą same)
+   a) Extensions → ReaPack → Import repositories... i wklej adres:
+       https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml
+   b) Extensions → ReaPack → Browse packages... → wyszukaj "Knob Sync" →
+      zaznacz "Emelowsky - Knob Sync for REAPER" → Install → Apply.
+   c) UWAGA - INNY FOLDER: ReaPack instaluje do .../REAPER/Scripts/Emelowsky/Knob Sync for REAPER/
+      (a nie do .../REAPER/Scripts/Knob Sync for REAPER/ jak przy instalacji ręcznej). Wybierz JEDEN sposób
+      instalacji; przy przejściu na ReaPack usuń starą ręczną kopię i jej akcje.
+
+INSTALACJA RĘCZNA
+1. W REAPERze: Options → Show REAPER resource path in explorer/finder.
+2. W folderze "Scripts" utwórz podfolder "Knob Sync for REAPER" i skopiuj do niego WSZYSTKIE 7 plików .lua
+   z paczki (wszystkie muszą leżeć w tym samym folderze):
+      "Emelowsky - Knob Sync for REAPER.lua"  - główny skrypt (okno)
+      "Emelowsky - Knob Sync for REAPER (....).lua"  - 6 akcji na skróty / pasek / Stream Deck
+3. Actions → Show action list → New action... → Load ReaScript... → zaznacz wszystkie 7 plików naraz (Ctrl+klik).
+4. Przypisz skróty (Actions → wybierz akcję → Add...). WAŻNE: Scope "Global + text fields",
+   nie samo "Global" - inaczej skrót nie zadziała, gdy kursor jest w polu tekstowym.
+5. (Opcjonalnie) Ikona na pasek: rozpakuj "Emelowsky - Knob Sync for REAPER (toolbar icon).zip" do folderu zasobów
+   REAPERa, potem Customize toolbar → Add → akcja → Icon... → "Emelowsky - Knob Sync for REAPER".
+
+UŻYCIE
+   a) Zaznacz w REAPERze ślady (albo itemy) z wtyczkami - pojawią się w oknie jako kolumny.
+   b) "Połącz" na początku wiersza = ta sama wtyczka na wszystkich zaznaczonych śladach.
+      Albo kliknij kafelki (też różne wtyczki) i "Połącz wybrane" - różne wtyczki parujesz w krosownicy.
+   c) Kręć gałką w dowolnej połączonej wtyczce - pozostałe idą za nią. Tryb "Względny" zachowuje różnice.
+   d) Shift + kręcenie = zmienia tylko tę jedną wtyczkę. Ctrl+Z w REAPERze cofa.
+   e) Zamknięcie okna tylko je chowa - połączenia działają dalej i są zapisane w projekcie.
+
+DEMO I LICENCJA
+   Bez licencji Knob Sync działa od razu jako DEMO, bez limitu czasu: 2 połączenia po 3 wtyczki,
+   Quick Link na 3 śladach. Aktywacja: "Mam klucz - aktywuj" → skopiuj Machine ID → panel klienta
+   https://plugins.emelowsky.com (zaloguj się e-mailem z zakupu i kluczem licencyjnym z Gumroad) →
+   odbierz klucz produktu → wklej go w oknie aktywacji razem z e-mailem → Aktywuj.
+   W polu klucza wklej KLUCZ PRODUKTU z panelu klienta, nie klucz z Gumroad.
+   Przy pierwszym uruchomieniu okno jest po angielsku - język zmienisz w Opcjach.
+
+Manual (PDF), EULA, kontakt: emelowsky.plugins@gmail.com · https://emelowsky.com/plugins/
+
+─────────────────────────────────────────
+EN
+─────────────────────────────────────────
+
+REAPER 7: the files from the "Lua 5.4 (REAPER 7)" folder. REAPER 6: the files from the "Lua 5.3 (REAPER 6)"
+folder (details in "Knob Sync for REAPER - REAPER 6 (Lua 5.3) PLEN.txt").
+Required: ReaImGui (Extensions → ReaPack → Browse packages → ReaImGui). Optional: js_ReaScriptAPI.
+
+INSTALLING WITH REAPACK (recommended - updates arrive on their own)
+   a) Extensions → ReaPack → Import repositories... and paste:
+       https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml
+   b) Extensions → ReaPack → Browse packages... → search for "Knob Sync" →
+      tick "Emelowsky - Knob Sync for REAPER" → Install → Apply.
+   c) NOTE - DIFFERENT FOLDER: ReaPack installs into .../REAPER/Scripts/Emelowsky/Knob Sync for REAPER/
+      (not .../REAPER/Scripts/Knob Sync for REAPER/ as a manual install). Pick ONE way to install; when you
+      switch to ReaPack, delete the old manual copy and its actions.
+
+MANUAL INSTALLATION
+1. In REAPER: Options → Show REAPER resource path in explorer/finder.
+2. In the "Scripts" folder create a subfolder "Knob Sync for REAPER" and copy ALL 7 .lua files from the package
+   into it (they must all be in the same folder):
+      "Emelowsky - Knob Sync for REAPER.lua"  - the main script (window)
+      "Emelowsky - Knob Sync for REAPER (....).lua"  - 6 actions for shortcuts / toolbar / Stream Deck
+3. Actions → Show action list → New action... → Load ReaScript... → select all 7 files at once (Ctrl+click).
+4. Assign shortcuts (Actions → select the action → Add...). IMPORTANT: Scope "Global + text fields",
+   not just "Global" - otherwise the shortcut won't work while the cursor is in a text field.
+5. (Optional) Toolbar icon: unzip "Emelowsky - Knob Sync for REAPER (toolbar icon).zip" into REAPER's resource folder,
+   then Customize toolbar → Add → the action → Icon... → "Emelowsky - Knob Sync for REAPER".
+
+USING IT
+   a) Select tracks (or items) with plugins in REAPER - they appear in the window as columns.
+   b) "Link" at the start of a row = the same plugin on all selected tracks.
+      Or click tiles (also different plugins) and "Link picked" - different plugins are paired in the patchbay.
+   c) Turn a knob in any linked plugin - the others follow. "Relative" mode keeps the differences.
+   d) Shift + turning = changes only this one plugin. Ctrl+Z in REAPER undoes.
+   e) Closing the window only hides it - the links keep working and are saved in the project.
+
+DEMO AND LICENSE
+   Without a license Knob Sync runs right away as a DEMO, no time limit: 2 links of 3 plugins each,
+   Quick Link on 3 tracks. Activation: "I have a key - activate" → copy the Machine ID → customer panel
+   https://plugins.emelowsky.com (log in with your purchase e-mail and the Gumroad license key) →
+   get the product key → paste it in the activation window together with your e-mail → Activate.
+   Paste the PRODUCT KEY from the customer panel into the key field, not the Gumroad key.
+   On the first run the window is in English - change the language in Options.
+
+Manual (PDF), EULA, contact: emelowsky.plugins@gmail.com · https://emelowsky.com/plugins/
