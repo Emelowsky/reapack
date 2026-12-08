@@ -4446,8 +4446,15 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="2.2.1" author="Emelowsky" time="2026-11-14T21:08:19Z">
-        <changelog><![CDATA[v2.2.1
+      <version name="2.2.2" author="Emelowsky" time="2026-12-08T22:07:18Z">
+        <changelog><![CDATA[v2.2.2
+- New: Delete last take - an orange icon in the bottom bar (and in the group right-click menu) removes the last take on all items of the group at the selected item, in one Undo step; no need to switch the active take
+- New group switch (right-click a group): Sync take deletion - a take you delete in one item also disappears from the other items of the group at the same place
+- Screen scaling other than 100%: popups (e.g. licence activation) no longer stop the script with a "no integer representation" error; an unexpected error in a window no longer adds a "Missing End()" error
+- Tooltips: Options > General > Show tooltips, long tooltips wrapped, sliders: Ctrl+click = type a value
+- Options: on/off fields as switches; DEMO: Buy full version button next to I have a key - activate
+
+v2.2.1
 - Large projects: the script only works when something changes in the project, so the screen no longer stutters
 - New option (Options > General, off by default): clicking an item selects its section between the cuts on all tracks of the group (e.g. when aligning drums to the grid); Ctrl+click adds another section, marquee selection works too
 - Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, Individual Take Sync Group shows what to set ("Multimonitor aware" mode, REAPER restart, Windows compatibility settings) and can open REAPER Preferences right away
@@ -4505,8 +4512,15 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="2.2.1" author="Emelowsky" time="2026-11-14T21:08:19Z">
-        <changelog><![CDATA[v2.2.1
+      <version name="2.2.2" author="Emelowsky" time="2026-12-08T22:07:18Z">
+        <changelog><![CDATA[v2.2.2
+- New: Delete last take - an orange icon in the bottom bar (and in the group right-click menu) removes the last take on all items of the group at the selected item, in one Undo step; no need to switch the active take
+- New group switch (right-click a group): Sync take deletion - a take you delete in one item also disappears from the other items of the group at the same place
+- Screen scaling other than 100%: popups (e.g. licence activation) no longer stop the script with a "no integer representation" error; an unexpected error in a window no longer adds a "Missing End()" error
+- Tooltips: Options > General > Show tooltips, long tooltips wrapped, sliders: Ctrl+click = type a value
+- Options: on/off fields as switches; DEMO: Buy full version button next to I have a key - activate
+
+v2.2.1
 - Large projects: the script only works when something changes in the project, so the screen no longer stutters
 - New option (Options > General, off by default): clicking an item selects its section between the cuts on all tracks of the group (e.g. when aligning drums to the grid); Ctrl+click adds another section, marquee selection works too
 - Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, Individual Take Sync Group shows what to set ("Multimonitor aware" mode, REAPER restart, Windows compatibility settings) and can open REAPER Preferences right away

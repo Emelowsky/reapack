@@ -35,7 +35,9 @@ tylko nad REAPERem, bez migania przy przesuwaniu).
       go uruchomić przyciskiem "Run", przypisać mu skrót klawiszowy, albo
       dodać jako przycisk na pasku narzędzi (ikona: rozpakuj
       "Emelowsky - Individual Take Sync Group (toolbar icon).zip" do folderu
-      zasobów REAPERa).
+      zasobów REAPERa, potem PPM na pasku → Customize toolbar... → Add... →
+      akcja skryptu → Select/close → zaznacz ją na liście → Edit → Set icon...
+      (REAPER 6: Icon...) → "Emelowsky - Individual Take Sync Group" → Save).
 
 5. WAŻNE — Scope skrótu: "Global + text fields", nie samo "Global"
    Przy przypisywaniu skrótu (Actions → wybierz skrypt → "Add..."), w
@@ -104,7 +106,10 @@ over REAPER, no flicker while you move them).
       can now run it with "Run", assign it a keyboard shortcut, or add it
       as a toolbar button (icon: unzip
       "Emelowsky - Individual Take Sync Group (toolbar icon).zip" into the
-      REAPER resource path).
+      REAPER resource path, then right-click the toolbar → Customize toolbar...
+      → Add... → the script's action → Select/close → select it in the list →
+      Edit → Set icon... (REAPER 6: Icon...) → "Emelowsky - Individual Take
+      Sync Group" → Save).
 
 5. IMPORTANT — Shortcut scope: "Global + text fields", not just "Global"
    When assigning a shortcut (Actions → select the script → "Add..."),
