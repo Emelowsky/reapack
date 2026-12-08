@@ -4893,8 +4893,13 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="1.0.0" author="Emelowsky" time="2026-11-22T09:26:43Z">
-        <changelog><![CDATA[v1.0.0
+      <version name="1.0.1" author="Emelowsky" time="2026-12-08T22:12:56Z">
+        <changelog><![CDATA[v1.0.1
+- Screen scaling other than 100%: popups (e.g. Options) no longer stop the script with a "no integer representation" error; an unexpected error in a window no longer adds a "Missing End()" error
+- Tooltips: hover an option for an explanation (Options > Appearance > Show tooltips), long tooltips wrapped, sliders: Ctrl+click = type an exact value
+- Options: on/off fields as switches
+
+v1.0.0
 - First release]]></changelog>
         <source file="EULA - Select Link for REAPER EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/EULA%20-%20Select%20Link%20for%20REAPER%20EN.pdf</source>
         <source file="EULA - Select Link for REAPER PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER/EULA%20-%20Select%20Link%20for%20REAPER%20PL.pdf</source>
@@ -4933,8 +4938,13 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="1.0.0" author="Emelowsky" time="2026-11-22T09:26:43Z">
-        <changelog><![CDATA[v1.0.0
+      <version name="1.0.1" author="Emelowsky" time="2026-12-08T22:12:56Z">
+        <changelog><![CDATA[v1.0.1
+- Screen scaling other than 100%: popups (e.g. Options) no longer stop the script with a "no integer representation" error; an unexpected error in a window no longer adds a "Missing End()" error
+- Tooltips: hover an option for an explanation (Options > Appearance > Show tooltips), long tooltips wrapped, sliders: Ctrl+click = type an exact value
+- Options: on/off fields as switches
+
+v1.0.0
 - First release]]></changelog>
         <source file="EULA - Select Link for REAPER EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Select%20Link%20for%20REAPER%20EN.pdf</source>
         <source file="EULA - Select Link for REAPER PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Select%20Link%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Select%20Link%20for%20REAPER%20PL.pdf</source>

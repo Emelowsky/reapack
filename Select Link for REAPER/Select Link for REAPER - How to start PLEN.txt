@@ -60,7 +60,7 @@ INSTALACJA PRZEZ REAPACK (zamiast kroków 1-4)
       zasobów REAPERa (krok 1) - ikony trafią do Data/toolbar_icons/.
    b) PPM na pasku narzędzi → Customize toolbar... → Add... → wybierz
       "Emelowsky - Select Link for REAPER".
-   c) Zaznacz nowy przycisk → Icon... → wybierz "Emelowsky - Select Link for REAPER"
+   c) Select/close, zaznacz nowy przycisk na liście → Edit → Set icon... (REAPER 6: Icon...) → wybierz "Emelowsky - Select Link for REAPER"
       → OK → Save.
    Przycisk świeci, gdy Select Link jest włączony; drugie kliknięcie go wyłącza.
 
@@ -133,7 +133,7 @@ INSTALLING WITH REAPACK (instead of steps 1-4)
       resource folder (step 1) - the icons go to Data/toolbar_icons/.
    b) Right-click the toolbar → Customize toolbar... → Add... → pick
       "Emelowsky - Select Link for REAPER".
-   c) Select the new button → Icon... → pick "Emelowsky - Select Link for REAPER"
+   c) Select/close, select the new button in the list → Edit → Set icon... (REAPER 6: Icon...) → pick "Emelowsky - Select Link for REAPER"
       → OK → Save.
    The button lights up while Select Link is on; a second click switches it off.
 
