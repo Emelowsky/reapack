@@ -4960,8 +4960,14 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="1.0.0" author="Emelowsky" time="2026-11-29T12:14:49Z">
-        <changelog><![CDATA[v1.0.0
+      <version name="1.0.1" author="Emelowsky" time="2026-12-08T12:34:29Z">
+        <changelog><![CDATA[v1.0.1
+- Fix: the window could fail to open on scaled / Retina screens ("number has no integer representation" in JS_Window_GetViewportFromRect, followed by "Missing End()")
+- An unexpected error while drawing no longer leaves the window half-open
+- DEMO: "Buy full version" button
+- Long tooltips wrap into a readable box; sliders: Ctrl+click = type a value
+
+v1.0.0
 - First release]]></changelog>
         <source file="EULA - Knob Sync for REAPER EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Knob%20Sync%20for%20REAPER/EULA%20-%20Knob%20Sync%20for%20REAPER%20EN.pdf</source>
         <source file="EULA - Knob Sync for REAPER PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Knob%20Sync%20for%20REAPER/EULA%20-%20Knob%20Sync%20for%20REAPER%20PL.pdf</source>
@@ -5007,8 +5013,14 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="1.0.0" author="Emelowsky" time="2026-11-29T12:14:49Z">
-        <changelog><![CDATA[v1.0.0
+      <version name="1.0.1" author="Emelowsky" time="2026-12-08T12:34:29Z">
+        <changelog><![CDATA[v1.0.1
+- Fix: the window could fail to open on scaled / Retina screens ("number has no integer representation" in JS_Window_GetViewportFromRect, followed by "Missing End()")
+- An unexpected error while drawing no longer leaves the window half-open
+- DEMO: "Buy full version" button
+- Long tooltips wrap into a readable box; sliders: Ctrl+click = type a value
+
+v1.0.0
 - First release]]></changelog>
         <source file="EULA - Knob Sync for REAPER EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Knob%20Sync%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Knob%20Sync%20for%20REAPER%20EN.pdf</source>
         <source file="EULA - Knob Sync for REAPER PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Knob%20Sync%20for%20REAPER%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Knob%20Sync%20for%20REAPER%20PL.pdf</source>
