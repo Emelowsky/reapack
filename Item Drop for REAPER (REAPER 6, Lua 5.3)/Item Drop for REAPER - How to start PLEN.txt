@@ -25,7 +25,7 @@ INSTALACJA RĘCZNA
 4. Przypisz skrót (Actions → wybierz skrypt → Add...). WAŻNE: Scope "Global + text fields",
    nie samo "Global" - inaczej skrót nie zadziała, gdy kursor jest w polu wyszukiwania.
 5. (Opcjonalnie) Ikona na pasek: rozpakuj "Emelowsky - Item Drop for REAPER (toolbar icon).zip" do folderu zasobów
-   REAPERa, potem Customize toolbar → Add → akcja → Icon... → "Emelowsky - Item Drop for REAPER".
+   REAPERa, potem Customize toolbar → Add → akcja → Edit → Set icon... (REAPER 6: Icon...) → "Emelowsky - Item Drop for REAPER".
 
 UŻYCIE
    a) Zaznacz itemy w REAPERze (mogą leżeć na różnych śladach).
@@ -67,7 +67,7 @@ MANUAL INSTALLATION
 4. Assign a shortcut (Actions → select the script → Add...). IMPORTANT: Scope "Global + text fields",
    not just "Global" - otherwise the shortcut won't work while the cursor is in the search field.
 5. (Optional) Toolbar icon: unzip "Emelowsky - Item Drop for REAPER (toolbar icon).zip" into REAPER's resource folder,
-   then Customize toolbar → Add → the action → Icon... → "Emelowsky - Item Drop for REAPER".
+   then Customize toolbar → Add → the action → Edit → Set icon... (REAPER 6: Icon...) → "Emelowsky - Item Drop for REAPER".
 
 USING IT
    a) Select items in REAPER (they may sit on different tracks).
