@@ -4572,6 +4572,103 @@ v2.2.0
       </version>
     </reapack>
   </category>
+  <category name="Item Selection Monitor">
+    <reapack name="Emelowsky - Item Selection Monitor.lua" type="script" desc="Emelowsky - Item Selection Monitor">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi
+Item Selection Monitor\par
+A floating window that shows the data of the selected items live - no more opening Item Properties (F2) just to check one value.\par
+Click an item and you see its track, take name, take volume and pan; select several items and you see all of them, one under another.\par
+\par
+Optional blocks (tick what you need under "Monitored data"):\par
+- Take plugins (FX chain) with bypassed / offline state\par
+- Source file, sample rate, channels, take channel mode\par
+- Position, length, start offset, fades\par
+- Playback rate, pitch, preserve pitch\par
+- Item colour, notes, group, lock, mute\par
+- Take automation (volume, pan, mute, pitch) and number of takes\par
+\par
+Read-only: it changes nothing in your project and adds no undo steps. Your own colours, font size and corner rounding; PL / EN / DE / FR / ES.\par
+\par
+Free - no licence, no limits. Download with manuals (PL + EN) and the toolbar icon: https://emelowsky.gumroad.com/l/item-selection-monitor\par
+All Emelowsky Plugins scripts, manuals and videos: https://emelowsky.com/plugins/\par
+Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7; for REAPER 6 install the "Item Selection Monitor (REAPER 6, Lua 5.3)" package.\par
+Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonitor aware" (Preferences > General > Advanced UI/system tweaks), then restart REAPER.
+}]]></description>
+        <link rel="website" href="https://emelowsky.gumroad.com/l/item-selection-monitor">Free download with manuals (Gumroad)</link>
+        <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
+        <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
+      </metadata>
+      <version name="2.7.1" author="Emelowsky" time="2026-12-09T08:13:27Z">
+        <changelog><![CDATA[v2.7.1
+- First release on ReaPack
+- Tooltips: hover an option for a short explanation (Options > General > "Show tooltips"); sliders: Ctrl+click to type an exact value
+- Options: "Close" button at the bottom, Esc / Enter closes the window; on/off options use the new family switch
+- An empty item (no take) shows "(no take)" instead of 0 dB / 0 and "Takes in item: 0"; a take without a name shows "(unnamed take)"
+- Only one running copy: with a manual install and the ReaPack one, the second copy shows a message instead of starting
+- Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, the script shows what to set and can open REAPER Preferences right away
+- An error while drawing a window no longer leaves the script stuck ("Missing End()")
+- About: link to all Emelowsky Plugins scripts, manuals and videos]]></changelog>
+        <source file="EULA - Item Selection Monitor EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/EULA%20-%20Item%20Selection%20Monitor%20EN.pdf</source>
+        <source file="EULA - Item Selection Monitor PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/EULA%20-%20Item%20Selection%20Monitor%20PL.pdf</source>
+        <source file="Emelowsky - Item Selection Monitor (toolbar icon).zip">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/Emelowsky%20-%20Item%20Selection%20Monitor%20%28toolbar%20icon%29.zip</source>
+        <source main="main" file="Emelowsky - Item Selection Monitor.lua">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/Emelowsky%20-%20Item%20Selection%20Monitor.lua</source>
+        <source file="Item Selection Monitor - How to start PLEN.txt">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/Item%20Selection%20Monitor%20-%20How%20to%20start%20PLEN.txt</source>
+        <source file="Item Selection Monitor - instrukcja obslugi (PL).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/Item%20Selection%20Monitor%20-%20instrukcja%20obslugi%20%28PL%29.pdf</source>
+        <source file="Item Selection Monitor - user manual (EN).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor/Item%20Selection%20Monitor%20-%20user%20manual%20%28EN%29.pdf</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Item Selection Monitor (REAPER 6, Lua 5.3)">
+    <reapack name="Emelowsky - Item Selection Monitor (REAPER 6, Lua 5.3).lua" type="script" desc="Emelowsky - Item Selection Monitor (REAPER 6, Lua 5.3)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi
+REAPER 6 (Lua 5.3) version of Item Selection Monitor. Install it only on REAPER 6 - on REAPER 7 use the main package "Item Selection Monitor".\par
+\par
+Item Selection Monitor\par
+A floating window that shows the data of the selected items live - no more opening Item Properties (F2) just to check one value.\par
+Click an item and you see its track, take name, take volume and pan; select several items and you see all of them, one under another.\par
+\par
+Optional blocks (tick what you need under "Monitored data"):\par
+- Take plugins (FX chain) with bypassed / offline state\par
+- Source file, sample rate, channels, take channel mode\par
+- Position, length, start offset, fades\par
+- Playback rate, pitch, preserve pitch\par
+- Item colour, notes, group, lock, mute\par
+- Take automation (volume, pan, mute, pitch) and number of takes\par
+\par
+Read-only: it changes nothing in your project and adds no undo steps. Your own colours, font size and corner rounding; PL / EN / DE / FR / ES.\par
+\par
+Free - no licence, no limits. Download with manuals (PL + EN) and the toolbar icon: https://emelowsky.gumroad.com/l/item-selection-monitor\par
+All Emelowsky Plugins scripts, manuals and videos: https://emelowsky.com/plugins/\par
+Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7; for REAPER 6 install the "Item Selection Monitor (REAPER 6, Lua 5.3)" package.\par
+Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonitor aware" (Preferences > General > Advanced UI/system tweaks), then restart REAPER.
+}]]></description>
+        <link rel="website" href="https://emelowsky.gumroad.com/l/item-selection-monitor">Free download with manuals (Gumroad)</link>
+        <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
+        <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
+      </metadata>
+      <version name="2.7.1" author="Emelowsky" time="2026-12-09T08:13:27Z">
+        <changelog><![CDATA[v2.7.1
+- First release on ReaPack
+- Tooltips: hover an option for a short explanation (Options > General > "Show tooltips"); sliders: Ctrl+click to type an exact value
+- Options: "Close" button at the bottom, Esc / Enter closes the window; on/off options use the new family switch
+- An empty item (no take) shows "(no take)" instead of 0 dB / 0 and "Takes in item: 0"; a take without a name shows "(unnamed take)"
+- Only one running copy: with a manual install and the ReaPack one, the second copy shows a message instead of starting
+- Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, the script shows what to set and can open REAPER Preferences right away
+- An error while drawing a window no longer leaves the script stuck ("Missing End()")
+- About: link to all Emelowsky Plugins scripts, manuals and videos]]></changelog>
+        <source file="EULA - Item Selection Monitor EN.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Item%20Selection%20Monitor%20EN.pdf</source>
+        <source file="EULA - Item Selection Monitor PL.pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/EULA%20-%20Item%20Selection%20Monitor%20PL.pdf</source>
+        <source file="Emelowsky - Item Selection Monitor (toolbar icon).zip">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/Emelowsky%20-%20Item%20Selection%20Monitor%20%28toolbar%20icon%29.zip</source>
+        <source main="main" file="Emelowsky - Item Selection Monitor.lua">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/Emelowsky%20-%20Item%20Selection%20Monitor.lua</source>
+        <source file="Item Selection Monitor - How to start PLEN.txt">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/Item%20Selection%20Monitor%20-%20How%20to%20start%20PLEN.txt</source>
+        <source file="Item Selection Monitor - REAPER 6 (Lua 5.3) PLEN.txt">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/Item%20Selection%20Monitor%20-%20REAPER%206%20%28Lua%205.3%29%20PLEN.txt</source>
+        <source file="Item Selection Monitor - instrukcja obslugi (PL).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/Item%20Selection%20Monitor%20-%20instrukcja%20obslugi%20%28PL%29.pdf</source>
+        <source file="Item Selection Monitor - user manual (EN).pdf">https://raw.githubusercontent.com/Emelowsky/reapack/main/Item%20Selection%20Monitor%20%28REAPER%206%2C%20Lua%205.3%29/Item%20Selection%20Monitor%20-%20user%20manual%20%28EN%29.pdf</source>
+      </version>
+    </reapack>
+  </category>
   <category name="Marker Tracker">
     <reapack name="Emelowsky - Marker Tracker.lua" type="script" desc="Emelowsky - Marker Tracker">
       <metadata>

@@ -1,0 +1,160 @@
+ITEM SELECTION MONITOR — SZYBKI START / QUICK START
+====================================================
+
+
+─────────────────────────────────────────
+PL — INSTRUKCJA INSTALACJI
+─────────────────────────────────────────
+
+INSTALACJA PRZEZ REAPACK (zamiast kroków 1-4)
+   Zamiast kopiować plik ręcznie możesz zainstalować Item Selection Monitor przez
+   ReaPack - wtedy aktualizacje przychodzą same (Extensions → ReaPack → Synchronize packages).
+   a) Extensions → ReaPack → Import repositories... i wklej adres:
+       https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml
+   b) Extensions → ReaPack → Browse packages... → wyszukaj "Item Selection Monitor" →
+      zaznacz "Emelowsky - Item Selection Monitor" (REAPER 6: pakiet z dopiskiem
+      "(REAPER 6, Lua 5.3)") → Install → Apply.
+   c) UWAGA - INNY FOLDER: ReaPack instaluje skrypt do
+       .../REAPER/Scripts/Emelowsky/Item Selection Monitor/
+      (z dodatkowym folderem "Emelowsky"), a nie do .../REAPER/Scripts/Item Selection Monitor/
+      jak przy instalacji ręcznej.
+   d) Akcję "Emelowsky - Item Selection Monitor" ReaPack sam dodaje do Action List -
+      krok 4 pomijasz.
+   e) Wybierz JEDEN sposób instalacji - przy przejściu na ReaPack usuń starą kopię
+      ręczną i jej akcję (druga kopia nie uruchomi się, tylko pokaże komunikat).
+   Ikona paska narzędzi (krok 7 - z paczki ze sklepu) działa tak samo.
+
+1. Otwórz folder zasobów REAPERa
+   W REAPERze: Options → Show REAPER resource path in explorer/finder.
+
+2. Stwórz folder na skrypt (jeśli jeszcze nie istnieje)
+   W środku znajdź folder "Scripts", a w nim utwórz nowy podfolder, np.:
+       Item Selection Monitor
+   Docelowa ścieżka będzie wyglądać mniej więcej tak:
+       .../REAPER/Scripts/Item Selection Monitor/
+
+3. Wgraj plik skryptu — tylko JEDEN plik jest potrzebny
+   Item Selection Monitor to jeden, w pełni samodzielny plik:
+       .../REAPER/Scripts/Item Selection Monitor/Emelowsky - Item Selection Monitor.lua
+   Skrypt jest bezpłatny i nie wymaga aktywacji. Wymaga rozszerzenia
+   ReaImGui (Extensions → ReaPack → Browse packages…, wyszukaj "ReaImGui").
+
+4. Dodaj skrypt do listy akcji REAPERa (Actions)
+   a) W REAPERze: Actions → Show action list.
+   b) Kliknij "New action..." → "Load ReaScript...".
+   c) Wskaż plik .lua, który wgrałeś w kroku 3.
+   d) Skrypt pojawi się na liście akcji jako "Emelowsky - Item Selection
+      Monitor" — od teraz możesz go uruchomić przyciskiem "Run", przypisać
+      mu skrót klawiszowy, albo dodać jako przycisk na pasku narzędzi
+      (przycisk podświetla się, gdy okno skryptu jest otwarte).
+
+5. WAŻNE — Scope skrótu: "Global + text fields", nie samo "Global"
+   Przy przypisywaniu skrótu (Actions → wybierz skrypt → "Add..."), w
+   oknie wyboru klawisza REAPER pozwala wybrać "Scope"/zakres działania
+   skrótu. Domyślne "Global" NIE wystarczy — trzeba wybrać "Global + text
+   fields", inaczej skrót przestanie działać za każdym razem, gdy kursor
+   będzie akurat w polu tekstowym — okna nie dałoby
+   się wtedy zamknąć własnym skrótem.
+
+6. Pierwsze uruchomienie
+   Interfejs startuje po angielsku — język zmienisz na górze okna Opcje
+   (przycisk "Options" w oknie monitora). Gdy żaden item nie jest
+   zaznaczony, monitor pokazuje logo i krótką podpowiedź; zaznacz item
+   w projekcie, a pojawią się jego dane. Opcje otwierają się w osobnym
+   oknie, które możesz zostawić obok monitora; na ich dole jest sekcja
+   "O skrypcie" / "About" z przyciskiem "Kopiuj informacje diagnostyczne"
+   (dołącz je do zgłoszenia problemu). Każde okno przesuwasz, łapiąc za
+   dowolne wolne miejsce.
+
+7. (Opcjonalnie) Ikona Item Selection Monitor na pasku narzędzi REAPERa
+   a) Rozpakuj "Emelowsky - Item Selection Monitor (toolbar icon).zip" do folderu
+      zasobów REAPERa (Options → Show REAPER resource path...) — pliki trafią do
+      Data/toolbar_icons (+ wersje 150 i 200 dla ekranów o większej skali).
+   b) Prawy klik na pasku narzędzi → Customize toolbar... → Add... → wybierz akcję
+      "Script: Emelowsky - Item Selection Monitor.lua" → Select/close → zaznacz ją na liście
+      → Edit → Set icon... (REAPER 6: Icon...) → wybierz "Emelowsky - Item Selection Monitor" → Save.
+
+Gotowe — możesz uruchomić Item Selection Monitor. Pełna instrukcja
+obsługi (wszystkie pola, filtry, Opcje, rozwiązywanie problemów) znajduje
+się w osobnym manualu dołączonym do pobrania
+("Item Selection Monitor - instrukcja obslugi (PL).pdf").
+
+
+─────────────────────────────────────────
+EN — INSTALLATION GUIDE
+─────────────────────────────────────────
+
+INSTALLING WITH REAPACK (instead of steps 1-4)
+   Instead of copying the file by hand you can install Item Selection Monitor
+   with ReaPack - updates then arrive on their own (Extensions → ReaPack →
+   Synchronize packages).
+   a) Extensions → ReaPack → Import repositories... and paste the address:
+       https://raw.githubusercontent.com/Emelowsky/reapack/main/index.xml
+   b) Extensions → ReaPack → Browse packages... → search for "Item Selection Monitor" →
+      tick "Emelowsky - Item Selection Monitor" (REAPER 6: the package marked
+      "(REAPER 6, Lua 5.3)") → Install → Apply.
+   c) NOTE - A DIFFERENT FOLDER: ReaPack installs the script into
+       .../REAPER/Scripts/Emelowsky/Item Selection Monitor/
+      (with an extra "Emelowsky" folder), not into .../REAPER/Scripts/Item Selection Monitor/
+      as with a manual install.
+   d) ReaPack adds the "Emelowsky - Item Selection Monitor" action to the Action List
+      by itself - skip step 4.
+   e) Pick ONE way to install - when you move to ReaPack, delete the old manual copy
+      and its action (a second copy won't start, it only shows a message).
+   The toolbar icon (step 7 - from the shop package) works the same way.
+
+1. Open REAPER's resource path
+   In REAPER: Options → Show REAPER resource path in explorer/finder.
+
+2. Create a folder for the script (if it doesn't exist yet)
+   Inside, find the "Scripts" folder, and create a new subfolder, e.g.:
+       Item Selection Monitor
+   The final path should look roughly like this:
+       .../REAPER/Scripts/Item Selection Monitor/
+
+3. Copy the script file in — only ONE file is needed
+   Item Selection Monitor is a single, fully self-contained file:
+       .../REAPER/Scripts/Item Selection Monitor/Emelowsky - Item Selection Monitor.lua
+   The script is free and needs no activation. It requires the ReaImGui
+   extension (Extensions → ReaPack → Browse packages…, search for
+   "ReaImGui").
+
+4. Add the script to REAPER's Action list
+   a) In REAPER: Actions → Show action list.
+   b) Click "New action..." → "Load ReaScript...".
+   c) Point it to the .lua file you copied in step 3.
+   d) The script will appear in the action list as "Emelowsky - Item
+      Selection Monitor" — you can now run it with "Run", assign it a
+      keyboard shortcut, or add it as a toolbar button (the button lights
+      up while the script window is open).
+
+5. IMPORTANT — Shortcut scope: "Global + text fields", not just "Global"
+   When assigning a shortcut (Actions → select the script → "Add..."),
+   REAPER's key-assignment dialog lets you pick a "Scope" for the
+   shortcut. The default "Global" is NOT enough — pick "Global + text
+   fields" instead, otherwise the shortcut will stop working whenever the
+   cursor happens to be inside a text field — you
+   wouldn't be able to close the window with its own shortcut.
+
+6. First launch
+   The interface starts in English — you can change the language at the
+   top of the Options window ("Options" button in the monitor window).
+   When no item is selected, the monitor shows the logo and a short hint;
+   select an item in your project and its data appears. Options open in a
+   separate window that you can keep next to the monitor; at the bottom
+   there is an "About" section with a "Copy diagnostic info" button
+   (include it when reporting a problem). Move any window by dragging an
+   empty spot.
+
+7. (Optional) Item Selection Monitor icon on REAPER's toolbar
+   a) Unzip "Emelowsky - Item Selection Monitor (toolbar icon).zip" into REAPER's
+      resource path (Options → Show REAPER resource path...) — the files go to
+      Data/toolbar_icons (+ 150 and 200 versions for scaled displays).
+   b) Right-click the toolbar → Customize toolbar... → Add... → pick the action
+      "Script: Emelowsky - Item Selection Monitor.lua" → Select/close → select it in the list
+      → Edit → Set icon... (REAPER 6: Icon...) → choose "Emelowsky - Item Selection Monitor" → Save.
+
+Done — you're ready to launch Item Selection Monitor. The full user guide
+(every field, filters, Options, troubleshooting) is in the separate
+manual included with your download
+("Item Selection Monitor - user manual (EN).pdf").
