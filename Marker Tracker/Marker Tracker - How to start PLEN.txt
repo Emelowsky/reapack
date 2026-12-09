@@ -56,7 +56,7 @@ INSTALACJA PRZEZ REAPACK (zamiast kroków 1-4)
       zasobów REAPERa (krok 1) - ikony trafią do Data/toolbar_icons/.
    b) PPM na pasku narzędzi → Customize toolbar... → Add... → wybierz
       "Emelowsky - Marker Tracker".
-   c) Zaznacz nowy przycisk → Icon... → wybierz "Emelowsky - Marker Tracker"
+   c) Select/close, zaznacz nowy przycisk na liście → Edit → Set icon... (REAPER 6: Icon...) → wybierz "Emelowsky - Marker Tracker"
       → OK → Save.
    Przycisk świeci, gdy licznik jest włączony; drugie kliknięcie go zamyka.
 
@@ -123,7 +123,7 @@ INSTALLING WITH REAPACK (instead of steps 1-4)
       resource folder (step 1) - the icons go to Data/toolbar_icons/.
    b) Right-click the toolbar → Customize toolbar... → Add... → pick
       "Emelowsky - Marker Tracker".
-   c) Select the new button → Icon... → pick "Emelowsky - Marker Tracker"
+   c) Select/close, select the new button in the list → Edit → Set icon... (REAPER 6: Icon...) → pick "Emelowsky - Marker Tracker"
       → OK → Save.
    The button lights up while the counter is on; a second click closes it.
 

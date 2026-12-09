@@ -4570,14 +4570,29 @@ Made for mixing: you jump around the song all the time, and one look tells you w
 Free - no license, no limits.\par
 Manuals (PDF, PL + EN) and the toolbar icon: free download on Gumroad: https://emelowsky.gumroad.com/l/marker-tracker\par
 All Emelowsky Plugins scripts, manuals and videos: https://emelowsky.com/plugins/\par
-Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7. For REAPER 6 use the Lua 5.3 package from Gumroad.
+Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7. For REAPER 6 use the Lua 5.3 package from Gumroad.\par
+Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonitor aware" (Preferences > General > Advanced UI/system tweaks), then restart REAPER.
 }]]></description>
         <link rel="website" href="https://emelowsky.gumroad.com/l/marker-tracker">Free download with manuals (Gumroad)</link>
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="1.0.3" author="Emelowsky" time="2026-11-05T23:10:43Z">
-        <changelog><![CDATA[v1.0.3
+      <version name="1.0.4" author="Emelowsky" time="2026-12-09T06:40:13Z">
+        <changelog><![CDATA[v1.0.4
+- Tooltips: hover an option for a short explanation (turn them off in Options > Appearance > "Show tooltips"); long tooltips wrap into a compact box
+- Sliders: Ctrl+click to type an exact value
+- On/off options in the Options window use the new family switch
+- Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, Marker Tracker shows what to set ("Multimonitor aware" mode, REAPER restart, Windows compatibility settings) and can open REAPER Preferences right away
+- Popups no longer end up off-screen with monitors at different scaling
+- The window opens instantly (no more 1-2 s delay with many windows open in the system)
+- Only one running copy: with a manual install and the ReaPack one, the second copy shows a message instead of starting
+- About: link to all Emelowsky Plugins scripts, manuals and videos
+- A counter at the bottom edge of a monitor opens Options on its own monitor
+- The "Arial Black" counter font now really is Arial Black
+- Popups are on top right away (they no longer land under the main window for a moment)
+- With two REAPERs running, the script in the other one no longer takes the mouse and selection away
+
+v1.0.3
 - REAPER dialogs (e.g. the question about terminating the script when you run it again on REAPER 6) always stay above the counter and the Marker Tracker windows, also when you click the counter
 
 v1.0.2
@@ -4622,14 +4637,29 @@ Made for mixing: you jump around the song all the time, and one look tells you w
 Free - no license, no limits.\par
 Manuals (PDF, PL + EN) and the toolbar icon: free download on Gumroad: https://emelowsky.gumroad.com/l/marker-tracker\par
 All Emelowsky Plugins scripts, manuals and videos: https://emelowsky.com/plugins/\par
-Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7. For REAPER 6 use the Lua 5.3 package from Gumroad.
+Requires ReaImGui (ReaPack). Optional: js_ReaScriptAPI. REAPER 7. For REAPER 6 use the Lua 5.3 package from Gumroad.\par
+Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonitor aware" (Preferences > General > Advanced UI/system tweaks), then restart REAPER.
 }]]></description>
         <link rel="website" href="https://emelowsky.gumroad.com/l/marker-tracker">Free download with manuals (Gumroad)</link>
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="1.0.3" author="Emelowsky" time="2026-11-05T23:10:43Z">
-        <changelog><![CDATA[v1.0.3
+      <version name="1.0.4" author="Emelowsky" time="2026-12-09T06:40:13Z">
+        <changelog><![CDATA[v1.0.4
+- Tooltips: hover an option for a short explanation (turn them off in Options > Appearance > "Show tooltips"); long tooltips wrap into a compact box
+- Sliders: Ctrl+click to type an exact value
+- On/off options in the Options window use the new family switch
+- Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, Marker Tracker shows what to set ("Multimonitor aware" mode, REAPER restart, Windows compatibility settings) and can open REAPER Preferences right away
+- Popups no longer end up off-screen with monitors at different scaling
+- The window opens instantly (no more 1-2 s delay with many windows open in the system)
+- Only one running copy: with a manual install and the ReaPack one, the second copy shows a message instead of starting
+- About: link to all Emelowsky Plugins scripts, manuals and videos
+- A counter at the bottom edge of a monitor opens Options on its own monitor
+- The "Arial Black" counter font now really is Arial Black
+- Popups are on top right away (they no longer land under the main window for a moment)
+- With two REAPERs running, the script in the other one no longer takes the mouse and selection away
+
+v1.0.3
 - REAPER dialogs (e.g. the question about terminating the script when you run it again on REAPER 6) always stay above the counter and the Marker Tracker windows, also when you click the counter
 
 v1.0.2
