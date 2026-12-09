@@ -4336,8 +4336,18 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="3.13" author="Emelowsky" time="2026-11-08T20:31:59Z">
-        <changelog><![CDATA[v3.13
+      <version name="3.14" author="Emelowsky" time="2026-12-09T06:56:08Z">
+        <changelog><![CDATA[v3.14
+- Tooltips: hover an option for a short explanation (turn them off in Options > Font and appearance > "Show tooltips"); a track name cut off in the list always shows in full; long tooltips wrap into a compact box
+- Sliders: Ctrl+click to type an exact value
+- DEMO: "Buy full version" button next to "I have a key - activate" (banner, limit message, locked Options)
+- On/off options in the Options window use the new family switch
+- Options: "Dock window in REAPER" / "Undock window" button - no Shift+drag needed
+- An error while drawing a window no longer leaves the script stuck ("Missing End()"); fix for screens with scaling other than 100% ("no integer representation" when opening popups)
+- Popups are on top right away (they no longer land under the main window for a moment)
+- With two REAPERs running, Fast Group in the other one no longer takes the mouse and selection away
+
+v3.13
 - Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, Fast Group shows what to set ("Multimonitor aware" mode, REAPER restart, Windows compatibility settings) and can open REAPER Preferences right away
 - Only one running copy: if Fast Group already runs from another folder (manual install and ReaPack), the second copy shows a message instead of starting
 - The Manager and the quick popup open much faster (no more ~1 s delay)
@@ -4391,8 +4401,18 @@ Screen scaling above 100% (e.g. laptops): REAPER HiDPI mode must be "Multimonito
         <link rel="website" href="https://emelowsky.com/plugins/">All Emelowsky Plugins scripts</link>
         <link rel="website" href="https://www.youtube.com/@EmelowskyPlugins">Tutorials (YouTube)</link>
       </metadata>
-      <version name="3.13" author="Emelowsky" time="2026-11-08T20:31:59Z">
-        <changelog><![CDATA[v3.13
+      <version name="3.14" author="Emelowsky" time="2026-12-09T06:56:08Z">
+        <changelog><![CDATA[v3.14
+- Tooltips: hover an option for a short explanation (turn them off in Options > Font and appearance > "Show tooltips"); a track name cut off in the list always shows in full; long tooltips wrap into a compact box
+- Sliders: Ctrl+click to type an exact value
+- DEMO: "Buy full version" button next to "I have a key - activate" (banner, limit message, locked Options)
+- On/off options in the Options window use the new family switch
+- Options: "Dock window in REAPER" / "Undock window" button - no Shift+drag needed
+- An error while drawing a window no longer leaves the script stuck ("Missing End()"); fix for screens with scaling other than 100% ("no integer representation" when opening popups)
+- Popups are on top right away (they no longer land under the main window for a moment)
+- With two REAPERs running, Fast Group in the other one no longer takes the mouse and selection away
+
+v3.13
 - Screen scaling above 100% with REAPER in an unsupported HiDPI mode: instead of a technical error, Fast Group shows what to set ("Multimonitor aware" mode, REAPER restart, Windows compatibility settings) and can open REAPER Preferences right away
 - Only one running copy: if Fast Group already runs from another folder (manual install and ReaPack), the second copy shows a message instead of starting
 - The Manager and the quick popup open much faster (no more ~1 s delay)

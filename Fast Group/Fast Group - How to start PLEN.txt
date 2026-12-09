@@ -115,8 +115,8 @@ INSTALACJA PRZEZ REAPACK (zamiast kroków 1-4)
       zasobów REAPERa (Options → Show REAPER resource path...) — pliki trafią do
       Data/toolbar_icons (+ wersje 150 i 200 dla ekranów o większej skali).
    b) Prawy klik na pasku narzędzi → Customize toolbar... → Add... → wybierz akcję
-      "Script: Emelowsky - Fast Group (manager).lua" → zaznacz ją na liście
-      → Icon... → wybierz "Emelowsky - Fast Group" → Save.
+      "Script: Emelowsky - Fast Group (manager).lua" → Select/close → zaznacz ją na liście
+      → Edit → Set icon... (REAPER 6: Icon...) → wybierz "Emelowsky - Fast Group" → Save.
 
 8. Ekran ze skalowaniem powyżej 100% (częste w laptopach)
    REAPER musi działać w trybie HiDPI "Multimonitor aware":
@@ -251,8 +251,8 @@ INSTALLING WITH REAPACK (instead of steps 1-4)
       resource path (Options → Show REAPER resource path...) — the files go to
       Data/toolbar_icons (+ 150 and 200 versions for scaled displays).
    b) Right-click the toolbar → Customize toolbar... → Add... → pick the action
-      "Script: Emelowsky - Fast Group (manager).lua" → select it in the list
-      → Icon... → choose "Emelowsky - Fast Group" → Save.
+      "Script: Emelowsky - Fast Group (manager).lua" → Select/close → select it in the list
+      → Edit → Set icon... (REAPER 6: Icon...) → choose "Emelowsky - Fast Group" → Save.
 
 8. Screen scaling above 100% (common on laptops)
    REAPER must run in the "Multimonitor aware" HiDPI mode:
