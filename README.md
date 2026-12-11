@@ -21,6 +21,6 @@ Then Extensions → ReaPack → Browse packages.
 
 Files install to `Scripts/Emelowsky/<Product>/`. REAPER 7 (Lua 5.4); REAPER 6 users take the Lua 5.3 package from the Gumroad download. Requires ReaImGui.
 
-Tutorials: https://www.youtube.com/@EmelowskyPlugins · Instagram: https://www.instagram.com/emelowskyplugins · Facebook: https://www.facebook.com/EmelowskyPlugins
+Tutorials: https://www.youtube.com/@EmelowskyPlugins · Instagram: https://www.instagram.com/emelowsky.plugins · Facebook: https://www.facebook.com/EmelowskyPlugins
 
 Contact: emelowsky.plugins@gmail.com
